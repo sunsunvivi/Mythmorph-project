@@ -1,0 +1,80 @@
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,1);
+}
+
+.final-score {
+  font-size: 26px;
+  margin-bottom: 40px;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,1);
+}
+
+button {
+  padding: 15px 40px;
+  font-size: 20px;
+  margin: 10px;
+  background: #fff;
+  color: #ff7cac;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #f1f1f1;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  font-size: 17px;
+}
+
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%; 
+  min-height: 100%;
+  z-index: -1;
+}
+
+.content {
+  position: fixed;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: 100%;
+  padding: 20px;
+}
+
+#myBtn {
+  width: 200px;
+  font-size: 18px;
+  padding: 10px;
+  border: none;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+#myBtn:hover {
+  background: #ddd;
+  color: black;
+}
+
+.container {
+  margin-top: 150px;
+  position: relative;
+  z-index: 1; /* ข้อความอยู่ด้านบน */
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* จัดกลางแนวนอน */
+  justify-content: center; /* จัดกลางแนวตั้ง */
+  height: 100vh;  /* กินเต็มความสูงจอ */
+  text-align: center; /* จัดข้อความกึ่งกลาง */
+}

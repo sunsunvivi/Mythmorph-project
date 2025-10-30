@@ -1,0 +1,91 @@
+[
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'Usually'",
+    "answer": "อย่างเคย"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'enjoin'",
+    "answer": "กำชับ"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'we'",
+    "answer": "พวกเรา"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'release'",
+    "answer": "ปล่อย"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'Have a condition'",
+    "answer": "มีข้อแม้"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'Hill'",
+    "answer": "เห"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'Float'",
+    "answer": "ลอยตัว"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'endeavor'",
+    "answer": "อุตส่าห์"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'accumulate'",
+    "answer": "สะสม"
+  },
+  {
+    "type": "fill_in_blank",
+    "question_text": "คำแปลภาษาอังกฤษ: 'cloth'",
+    "answer": "ผ้า"
+  },
+  {
+    "type": "matching",
+    "thai_words": [
+      "จัด",
+      "ใหญ่โต",
+      "เสี่ยงชีวิต",
+      "แวง",
+      "พนักงาน"
+    ],
+    "english_words": [
+      "longitude",
+      "Huge",
+      "risk",
+      "employee",
+      "Arrange"
+    ],
+    "answer_key": [
+      {
+        "thai": "ใหญ่โต",
+        "english": "Huge"
+      },
+      {
+        "thai": "แวง",
+        "english": "longitude"
+      },
+      {
+        "thai": "พนักงาน",
+        "english": "employee"
+      },
+      {
+        "thai": "จัด",
+        "english": "Arrange"
+      },
+      {
+        "thai": "เสี่ยงชีวิต",
+        "english": "risk"
+      }
+    ]
+  }
+]

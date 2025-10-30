@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Mythmorph - Intro</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">MYTHMORPH</h1>
+    <h2 class="subtitle">Select Language</h2>
+
+    <div class="buttons">
+      <button onclick="selectLanguage('en')">🇬🇧 English</button>
+      <button onclick="selectLanguage('ja')">🇯🇵 日本語</button>
+    </div>
+
+    <div class="music-button">
+      <button id="musicBtn">🔇 Music Off</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+    <source src="ssvid.net--Liyue.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+  
+  <script src="script_music_index.js"></script>
+
+    <video autoplay muted loop id="myVideo">
+    <source src="https://v1.pinimg.com/videos/mc/expMp4/86/6a/ea/866aeae257d7f79740dbe96d85be58b6_t3.mp4" type="video/mp4">
+    </video>
+  
+    <script>
+    function selectLanguage(lang) {
+        localStorage.setItem('selectedLang', lang); // เก็บภาษาที่เลือก
+        window.location.href = `play_${lang}.html`; // ไปหน้าเกมตามภาษา
+    }
+    </script>
+
+</body>
+</html>

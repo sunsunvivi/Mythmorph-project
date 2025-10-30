@@ -1,0 +1,81 @@
+body {
+  font-family: cursive;
+  background: #ffa76c;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.game-container {
+  background: rgb(178, 207, 254);
+  color: #0c0c0c;
+  width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.timer {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff2e2ea2;
+  margin-bottom: 20px;
+}
+
+.question {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #000000;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.choice {
+  padding: 12px;
+  border-radius: 10px;
+  background: #eee;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 18px;
+}
+
+.choice:hover {
+  background: #ddd;
+}
+
+.choice.correct {
+  background: #2ecc71 !important;
+  color: white;
+}
+
+.choice.wrong {
+  background: #e74c3c !important;
+  color: white;
+}
+
+.score {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.home-btn {
+  margin-bottom: 25px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background: #ff7cac;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.home-btn:hover {
+  background: #fe659d;
+}

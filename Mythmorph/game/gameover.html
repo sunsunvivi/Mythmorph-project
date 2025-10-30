@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Mythmorph - Game Over</title>
+  <link rel="stylesheet" href="gameover.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Game Over</h1>
+    <p id="final-score" class="final-score"></p>
+    <button id="retryBtn"'">🔄 RETRY</button>
+    <button onclick="location.href='index.html'">🏠 MAIN MENU</button>
+  </div>
+
+  <video autoplay muted loop id="myVideo">
+  <source src="https://v1.pinimg.com/videos/iht/hls/12/69/03/1269037116728e8c8887f77f99b9198e.m3u8" type="video/mp4">
+  </video>
+
+  <div class="music-button">
+      <button id="musicBtn">🔇 Music Off</button>
+    </div>
+    <audio id="bgMusic" loop>
+    <source src="Rain Sound Effect - Rain Sounds  No copyright sound Effect.mp3" type="audio/mpeg">
+  </audio>
+  </div>
+  <script src="script_music_gameover.js"></script>
+  </div>
+
+  <script>
+    // โหลดคะแนนจาก localStorage
+    document.getElementById("final-score").innerText =
+      "TOTAL SCORE : " + (localStorage.getItem("score") || 0);
+
+    // RETRY ตามภาษาที่เลือก
+    const retryBtn = document.getElementById('retryBtn');
+    retryBtn.addEventListener('click', () => {
+        const lang = localStorage.getItem('selectedLang') || 'en';
+        window.location.href = `play_${lang}.html`;
+    });
+  </script>
+</body>
+</html>
